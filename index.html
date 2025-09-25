@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard CRM del Docente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <!-- RUTA CORREGIDA -->
+  <link rel="icon" href="456622634_988979069691056_2223863204690138543_n.jpg"> 
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "chart.js/auto": "https://esm.sh/chart.js@4.4.3/auto",
+      "dayjs": "https://cdn.jsdelivr.net/npm/dayjs@1.11.11/+esm"
+    }
+  }
+  </script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <!-- RUTA CORREGIDA -->
+      <img src="456622634_988979069691056_2223863204690138543_n.jpg" alt="Colegio Trilingüe" class="logo">
+      <div class="brand-info">
+        <span class="school">Colegio Trilingüe</span>
+        <span class="city">Pánuco, Ver.</span>
+      </div>
+      <button id="toggleSidebar" class="icon-btn" aria-label="Plegar menú">⟨⟩</button>
+    </div>
+    <div class="sidebar-topbar glass">
+      <button class="icon-btn mobile-only" id="openSidebar" aria-label="Abrir menú">☰</button>
+      <div class="top-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Cambiar tema">🌓</button>
+        <button class="icon-btn" id="notifyBtn" aria-label="Notificaciones">🔔<span class="dot" id="notifyDot" style="display: none;"></span></button>
+        <div class="profile">
+          <div class="avatar">RP</div>
+          <div class="meta">
+            <div class="name">Prof. Rod</div>
+            <div class="role">Docente</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="nav-item active" data-section="inicio"><span class="icon">🏠</span><span class="label">Inicio</span></button>
+      <button class="nav-item" data-section="horario"><span class="icon">📅</span><span class="label">Horario</span></button>
+      <button class="nav-item" data-section="materias"><span class="icon">📚</span><span class="label">Materias</span></button>
+      <button class="nav-item" data-section="evaluaciones"><span class="icon">📝</span><span class="label">Evaluaciones</span></button>
+      <button class="nav-item" data-section="seguimiento"><span class="icon">🎯</span><span class="label">Seguimiento</span></button>
+      <button class="nav-item" data-section="tareas"><span class="icon">📤</span><span class="label">Tareas</span></button>
+      <button class="nav-item" data-section="estadisticas"><span class="icon">📈</span><span class="label">Estadísticas</span></button>
+      <button class="nav-item" data-section="ajustes"><span class="icon">⚙️</span><span class="label">Ajustes</span></button>
+    </nav>
+  </aside>
+
+  <div class="page">
+    <main id="content" class="content"></main>
+  </div>
+  <footer class="bottombar glass">
+    <div class="search">
+      <input id="globalSearch" type="search" placeholder="Buscar alumnos, tareas, materias…" />
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <div id="searchResults" class="search-results glass"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
